@@ -131,8 +131,7 @@ a {
 /* === Dr. Sherlock | @dr5lf Luxury Minimalist Theme === */
 @font-face {
   font-family: 'KhaleefaCustomFont';
-  src: url('/fonts/اسم-ملف-الخط-بالضبط.woff2') format('woff2');
-  font-weight: 100 900;
+src: url('/fonts/thmanyahsans-Light.woff2') format('woff2');  font-weight: 100 900;
   font-display: swap;
 }
 
