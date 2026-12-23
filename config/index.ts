@@ -1,7 +1,7 @@
 import type { AppInfo } from '@/types/app'
 export const APP_ID = `https://cloud.dify.ai/agents/01a2a398-8b4d-7034-839a-bc19d0d2e81f/access`
 export const API_KEY = `app-oCxS8m1dbYMfb8zhXcuaScCV`
-export const API_URL = `[https://api.dify.ai/v1](https://api.dify.ai/v1)`
+export const API_URL = `https://api.dify.ai/v1`
 export const APP_INFO: AppInfo = {
   title: 'dr.sherllock holmes',
   description: '',
