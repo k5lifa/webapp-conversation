@@ -127,4 +127,41 @@ a {
   -webkit-text-fill-color: transparent;
   background-clip: text;
   text-fill-color: transparent;
+/* === Dr. Sherlock | @dr5lf Luxury Minimalist Theme === */
+@font-face {
+  font-family: 'KhaleefaCustomFont';
+  src: url('/fonts/اسم-ملف-الخط-بالضبط.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+html, body, div, span, p, h1, h2, h3, button, input, textarea {
+  font-family: 'KhaleefaCustomFont', sans-serif !important;
+}
+
+body {
+  background-color: #000000 !important;
+  color: #FFFFFF !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* تحويل الخلفيات البيضاء والرمادية الافتراضية إلى أسود داكن فخم */
+.bg-white, .bg-gray-50, .bg-gray-100 {
+  background-color: #0A0A0A !important;
+  color: #FFFFFF !important;
+  border-color: #222222 !important;
+}
+
+/* تحويل الأزرار الزرقاء الافتراضية إلى أزرار بيضاء بنص أسود حاد */
+button[type="submit"], .bg-primary-600, .bg-blue-600 {
+  background-color: #FFFFFF !important;
+  color: #000000 !important;
+  font-weight: 700 !important;
+  border-radius: 6px !important;
+}
+
+/* تدرج عناوين الأسئلة */
+h3 {
+  font-size: 24px !important;
+  font-weight: 700 !important;
 }
